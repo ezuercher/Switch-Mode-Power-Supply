@@ -1,0 +1,14 @@
+Input Voltage: 9 V DC from a solar powered cell
+Output Voltage: 4.5 - 5.5 V DC
+Output Current Requirements:
+21mA for MCU
+280uA x 2 for ADC (For IDD and IREF)
+95uA for VREF
+Ripple Maximum: To be determined
+Power Requirements: Output Voltage * Output Current
+Efficiency Requirements: Shooting for > 80%, since system will be remote
+EMI considerations: Will be using wifi, 2.4-5 GHz, will high frequency switching interfere?
+Electrical Isolation: Not necessary
+
+
+

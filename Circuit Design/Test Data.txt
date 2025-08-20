@@ -1,0 +1,21 @@
+9V Battery @9.25V
+
+On breadboard, no load:
+Input Current: 5mA
+Output Voltage: 5.193V
+Output Current: N/A
+
+On breadboard, 1K ohm load:
+Input current: 8mA
+Output Voltage: 4.777V
+Output Current: 5mA
+
+On breadboard, 10K ohm load:
+Input current: 5mA
+Output Voltage: 5.208V
+Output Current: 1mA
+
+On breadboard, 100K ohm load:
+Input current: 5mA
+Output Voltage: 5.215V
+Output current: Too small to measure

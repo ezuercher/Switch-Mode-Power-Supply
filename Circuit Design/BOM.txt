@@ -1,0 +1,38 @@
+Vout = Vref * (1 + R2/R1)
+
+Where Vout = 5.0, Vref = 1.21, R1 = 1k
+R2 = 3132.23
+
+R1: Check
+R2: need 
+Inductor: need Found
+Catch Diode: need Found
+Output Capacitor: need Found
+Input Capacitor: need Found
+Boost Capacitor: need Found
+
+
+ExT: 8.576
+Inductor Value: 33uH
+Inductor Code: L23
+Supplier PNs (Through Hole):
+Schott -> 67144090
+Renco -> RL-5471-7
+Pulse Engineering -> PE-53823
+
+Output Capacitor:
+Capacitor Code: C4
+
+Catch Diode:
+Schottky
+1A forward current
+11.25V Min Reverse Voltage Rating
+
+Aluminum Input Capacitor:
+RMS Rating > 500mA
+Voltage Rating > 11.25 V
+Roughly 330 uF?
+
+Ceramic Boost Capacitor:
+0.01uF
+50V
